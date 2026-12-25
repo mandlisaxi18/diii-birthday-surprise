@@ -105,7 +105,7 @@ function memories() {
         box.textContent = "🎀";
         img.replaceWith(box);
       };
-      img.src = 'photos/' + name;
+      img.src = name;
       f.append(img, cap);
       return f;
     }));
@@ -114,7 +114,7 @@ function memories() {
 
 function missingSong() {
   $('s5').classList.remove('playing');
-  $('note').textContent = 'Song file not found. Add music/personal-dedication-song.mp3';
+  $('note').textContent = 'Song file not found. check personal-dedication-song.mp3';
   active = bg;
   if (wanted) play(bg);
 }
