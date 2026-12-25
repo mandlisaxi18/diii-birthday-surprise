@@ -7,7 +7,7 @@ const CONTENT = {
     "Thank you for being my favourite person to annoy 😂",
     "Tu chhe etle life vadhare sundar chhe 💗"
   ],
-  // photos/memory-01.jpg gets the first caption, and so on
+  // memory-01.jpg gets the first caption, and so on
   captions: [
     "♡", "🥹", "✨", "🌸", "💗",
     "🎈😂", "🎂", "🎀", "👣💞", "🥰",
