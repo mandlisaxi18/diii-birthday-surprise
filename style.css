@@ -1,0 +1,77 @@
+:root{
+  --deep:#4a2232;      /* deep dusty burgundy background */
+  --wine:#6b2f46;      /* dark rose */
+  --mauve:#8a5670;     /* muted mauve */
+  --rose:#b8506d;
+  --blush:#f2c6d0;     /* soft highlights */
+  --cream:#fff1e6;     /* text */
+  --champ:#e8d3b0;     /* champagne accent */
+  --paper:#e9b9c5;     /* dusty-pink letter paper */
+  --ink:#4a1f30;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;min-height:100vh;overflow-x:hidden;color:var(--cream);font:500 1.05rem/1.6 Nunito,sans-serif;text-align:center;
+  background:var(--deep) radial-gradient(#8a567055 2px,transparent 3px) 0 0/34px 34px}
+h1,h2{font-family:Pacifico,cursive;font-weight:400;color:var(--blush);line-height:1.45;margin:.4em 0;text-shadow:0 2px 12px #2a0f1a99}
+h1{font-size:clamp(2rem,8vw,3.2rem)}
+.stage{display:none;max-width:960px;margin:auto;padding:40px 16px 90px}
+.stage.active{display:block;animation:in .8s ease}
+@keyframes in{from{opacity:0;transform:scale(.97)}}
+button{font:700 1rem Nunito,sans-serif;background:var(--rose);color:var(--cream);border:2px dashed var(--champ);border-radius:40px;padding:13px 24px;margin:10px 5px;cursor:pointer;box-shadow:0 4px 14px #2a0f1a66}
+button.soft{background:var(--wine);color:var(--blush);border:2px solid var(--champ)}
+button:focus-visible{outline:3px solid var(--champ);outline-offset:3px}
+
+/* Stage 1 */
+.pair{padding:34px 10px 30px;border-radius:50%/45%;background:radial-gradient(closest-side,#8a567066,transparent);display:flex;justify-content:center;align-items:flex-end;gap:clamp(20px,6vw,56px);margin:clamp(30px,8vh,80px) auto clamp(14px,3vh,28px);max-width:420px}
+.gift{flex:none;width:170px;margin:0;filter:drop-shadow(0 6px 10px #2a0f1a66);animation:bob 2.4s ease-in-out infinite}
+.tiny{letter-spacing:.35em;color:var(--champ);margin:0 0 8px}
+.lid{position:relative;flex:none;z-index:1;height:42px;width:190px;margin-left:-10px;background:#d98aa3 linear-gradient(90deg,transparent 80px,var(--champ) 80px 110px,transparent 110px);border:2px solid var(--champ);border-radius:10px;transition:.8s;box-shadow:0 4px 10px #2a0f1a66}
+.gbow{position:absolute;left:43px;bottom:24px}
+.box{height:125px;border:2px solid var(--champ);border-top:0;background:#c0607f linear-gradient(90deg,transparent 70px,var(--champ) 70px 100px,transparent 100px);border-radius:0 0 18px 18px;font-size:3rem;line-height:125px;color:var(--cream);box-shadow:0 6px 14px #2a0f1a66}
+.opened .lid{transform:translate(70px,-110px) rotate(28deg);opacity:0}
+@keyframes bob{50%{transform:translateY(-9px)}}
+@media(max-width:420px){.gift{zoom:.9}}
+/* Stage 2 */
+#s2{padding-top:120px}
+.bunting{position:absolute;top:0;left:0;right:0;height:34px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='34'%3E%3Cpath d='M0 0h40L20 30z' fill='%23b8506d'/%3E%3Cpath d='M40 0h40L60 30z' fill='%23e8d3b0'/%3E%3Cpath d='M80 0h40l-20 30z' fill='%23f2c6d0'/%3E%3C/svg%3E") repeat-x;filter:drop-shadow(0 3px 3px #2a0f1a66)}
+.bunting:not(.on){display:none}
+#s2.active .bunting{display:block}
+.date{font:400 1.5rem Kalam,cursive;color:var(--champ)}
+.cake{font-size:clamp(3.4rem,14vw,4.6rem);animation:bob 3s infinite}
+.balloons span{position:absolute;top:50px;left:4%;font-size:clamp(2.6rem,11vw,3.8rem);animation:bob 3.5s infinite;filter:drop-shadow(0 4px 6px #2a0f1a55)}
+.balloons span:nth-child(2){left:auto;right:4%;animation-delay:1s}
+.balloons span:nth-child(3){left:20%;top:60px;font-size:2rem;animation-delay:.4s}
+.balloons span:nth-child(4){left:auto;right:20%;top:60px;font-size:2rem;animation-delay:1.4s}
+ul{list-style:none;padding:0;max-width:560px;margin:auto}
+li{background:var(--wine);border:1px solid #e8d3b055;border-radius:22px 6px;padding:12px 18px;margin:12px 0;animation:in .7s both;box-shadow:0 4px 12px #2a0f1a55}
+
+/* Stage 3: letter */
+.paper{max-width:700px;margin:0 auto 14px;padding:30px clamp(18px,6vw,56px);text-align:left;color:var(--ink);border:2px solid var(--rose);outline:7px solid var(--wine);border-radius:8px;
+  background:repeating-linear-gradient(var(--paper) 0 33px,#d99fb0 33px 34px);font:400 1.12rem/34px Kalam,cursive;box-shadow:0 10px 28px #2a0f1a88}
+#letter{white-space:pre-wrap;overflow-wrap:break-word}
+.bow{text-align:center;font-size:2.4rem;line-height:1.6}
+.pen{display:inline-block;width:0;animation:write .5s infinite alternate}
+@keyframes write{to{transform:translateY(-3px) rotate(8deg)}}
+
+/* Stage 4: dark-pink polaroids */
+#gallery{columns:3 230px;column-gap:22px;margin:24px 0}
+figure{break-inside:avoid;display:inline-block;width:100%;margin:0 0 22px;padding:10px 10px 6px;background:#a04a68;border:1px solid var(--champ);box-shadow:0 6px 16px #2a0f1a88;transform:rotate(-2deg);animation:in .8s both}
+figure:nth-child(even){transform:rotate(2deg)}
+figure img{display:block;width:100%;height:auto}
+.missing{aspect-ratio:4/5;display:grid;place-content:center;background:var(--mauve);font-size:2.5rem}
+.missing small{font-size:.8rem;color:var(--cream)}
+figcaption{font:400 1.15rem Kalam,cursive;padding-top:6px;color:var(--cream)}
+
+/* Stage 5 */
+#disc{width:180px;height:180px;margin:20px auto;border-radius:50%;display:grid;place-content:center;font-size:3rem;background:repeating-radial-gradient(#5a2438 0 5px,#7b3650 6px 9px);border:8px solid var(--champ)}
+.playing #disc{animation:spin 6s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+progress{width:min(320px,85%);accent-color:var(--champ)}
+.flame{animation:flicker .6s infinite alternate;transform-origin:center bottom;transform-box:fill-box}
+.f2{animation-delay:.25s}
+@keyframes flicker{to{transform:scale(.85,1.1)}}
+#music{position:fixed;right:12px;bottom:12px;z-index:3;padding:8px 16px;margin:0}
+.bit{position:fixed;pointer-events:none;z-index:2;animation:fly 3s ease-out forwards}
+@keyframes fly{to{transform:translate(var(--x),var(--y)) rotate(320deg);opacity:0}}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;animation-iteration-count:1!important}.bit{display:none}}
