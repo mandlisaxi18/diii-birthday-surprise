@@ -11,7 +11,7 @@ const CONTENT = {
   captions: [
     "♡", "🥹", "✨", "🌸", "💗",
     "🎈😂", "🎂", "🎀", "👣💞", "🥰",
-    "📸", "😸", "P💕", "🌟", "To be continued... ♡"
+    "📸", "😸", "💕", "🌟", "To be continued... ♡"
   ],
   letter: `Dear Diii, 💗
 
